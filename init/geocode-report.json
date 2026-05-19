@@ -1,0 +1,321 @@
+[
+  {
+    "index": 1,
+    "title": "Cozy Beachfront Cottage",
+    "query": "Malibu, United States",
+    "place_name": "Malibu, California, United States",
+    "relevance": 1,
+    "coordinates": [
+      -118.68561,
+      34.03688
+    ]
+  },
+  {
+    "index": 2,
+    "title": "Modern Loft in Downtown",
+    "query": "New York City, United States",
+    "place_name": "New York, New York, United States",
+    "relevance": 1,
+    "coordinates": [
+      -74.005994,
+      40.712749
+    ]
+  },
+  {
+    "index": 3,
+    "title": "Mountain Retreat",
+    "query": "Aspen, United States",
+    "place_name": "Aspen, Colorado, United States",
+    "relevance": 1,
+    "coordinates": [
+      -106.819217,
+      39.190681
+    ]
+  },
+  {
+    "index": 4,
+    "title": "Historic Villa in Tuscany",
+    "query": "Florence, Italy",
+    "place_name": "Firenze, Florence, Italy",
+    "relevance": 1,
+    "coordinates": [
+      11.256129,
+      43.771484
+    ]
+  },
+  {
+    "index": 5,
+    "title": "Secluded Treehouse Getaway",
+    "query": "Portland, United States",
+    "place_name": "Portland, Oregon, United States",
+    "relevance": 1,
+    "coordinates": [
+      -122.678367,
+      45.515197
+    ]
+  },
+  {
+    "index": 6,
+    "title": "Beachfront Paradise",
+    "query": "Cancun, Mexico",
+    "place_name": "Cancún, Quintana Roo, Mexico",
+    "relevance": 1,
+    "coordinates": [
+      -86.85176,
+      21.16188
+    ]
+  },
+  {
+    "index": 7,
+    "title": "Rustic Cabin by the Lake",
+    "query": "Lake Tahoe, United States",
+    "place_name": "Lake Tahoe, Brownsville, Texas 78520, United States",
+    "relevance": 1,
+    "coordinates": [
+      -97.55028,
+      26.0088
+    ]
+  },
+  {
+    "index": 8,
+    "title": "Luxury Penthouse with City Views",
+    "query": "Los Angeles, United States",
+    "place_name": "Los Angeles, California, United States",
+    "relevance": 1,
+    "coordinates": [
+      -118.254187,
+      34.048051
+    ]
+  },
+  {
+    "index": 9,
+    "title": "Ski-In/Ski-Out Chalet",
+    "query": "Verbier, Switzerland",
+    "place_name": "Verbier, Valais, Switzerland",
+    "relevance": 1,
+    "coordinates": [
+      7.229043,
+      46.096066
+    ]
+  },
+  {
+    "index": 10,
+    "title": "Safari Lodge in the Serengeti",
+    "query": "Serengeti National Park, Tanzania",
+    "place_name": "National Park, Lajpat Nagar, New Delhi, South East Delhi, Delhi, India",
+    "relevance": 0.5,
+    "coordinates": [
+      77.23848,
+      28.563276
+    ]
+  },
+  {
+    "index": 11,
+    "title": "Historic Canal House",
+    "query": "Amsterdam, Netherlands",
+    "place_name": "Amsterdam, North Holland, Netherlands",
+    "relevance": 1,
+    "coordinates": [
+      4.9,
+      52.378
+    ]
+  },
+  {
+    "index": 12,
+    "title": "Private Island Retreat",
+    "query": "Fiji, Fiji",
+    "place_name": "集集, 集集鎮, Nantou County, Taiwan",
+    "relevance": 0.875,
+    "coordinates": [
+      120.782906,
+      23.831717
+    ]
+  },
+  {
+    "index": 13,
+    "title": "Charming Cottage in the Cotswolds",
+    "query": "Cotswolds, United Kingdom",
+    "place_name": "Cotswolds, Hatfield, AL10 8JR, United Kingdom",
+    "relevance": 1,
+    "coordinates": [
+      -0.229842,
+      51.74895
+    ]
+  },
+  {
+    "index": 14,
+    "title": "Historic Brownstone in Boston",
+    "query": "Boston, United States",
+    "place_name": "Boston, Massachusetts, United States",
+    "relevance": 1,
+    "coordinates": [
+      -71.056804,
+      42.35888
+    ]
+  },
+  {
+    "index": 15,
+    "title": "Beachfront Bungalow in Bali",
+    "query": "Bali, Indonesia",
+    "place_name": "Bali, Indonesia",
+    "relevance": 1,
+    "coordinates": [
+      115.219118,
+      -8.652497
+    ]
+  },
+  {
+    "index": 16,
+    "title": "Mountain View Cabin in Banff",
+    "query": "Banff, Canada",
+    "place_name": "Banff, Alberta, Canada",
+    "relevance": 1,
+    "coordinates": [
+      -115.57096,
+      51.176613
+    ]
+  },
+  {
+    "index": 17,
+    "title": "Art Deco Apartment in Miami",
+    "query": "Miami, United States",
+    "place_name": "Miami, Miami, Florida 33126, United States",
+    "relevance": 1,
+    "coordinates": [
+      -80.330738,
+      25.789069
+    ]
+  },
+  {
+    "index": 18,
+    "title": "Tropical Villa in Phuket",
+    "query": "Phuket, Thailand",
+    "place_name": "Phuket, Phuket, Thailand",
+    "relevance": 1,
+    "coordinates": [
+      98.38732,
+      7.88346
+    ]
+  },
+  {
+    "index": 19,
+    "title": "Historic Castle in Scotland",
+    "query": "Scottish Highlands, United Kingdom",
+    "place_name": "Highlands, Costessey, Norwich, NR8 5EA, United Kingdom",
+    "relevance": 0.703704,
+    "coordinates": [
+      1.220874,
+      52.658926
+    ]
+  },
+  {
+    "index": 20,
+    "title": "Desert Oasis in Dubai",
+    "query": "Dubai, United Arab Emirates",
+    "place_name": "Dubai, Dubai, United Arab Emirates",
+    "relevance": 1,
+    "coordinates": [
+      55.297558,
+      25.25809
+    ]
+  },
+  {
+    "index": 21,
+    "title": "Rustic Log Cabin in Montana",
+    "query": "Montana, United States",
+    "place_name": "Montana, United States",
+    "relevance": 1,
+    "coordinates": [
+      -109.172599,
+      47.072515
+    ]
+  },
+  {
+    "index": 22,
+    "title": "Beachfront Villa in Greece",
+    "query": "Mykonos, Greece",
+    "place_name": "Mykonos, South Aegean, Greece",
+    "relevance": 1,
+    "coordinates": [
+      25.326384,
+      37.446503
+    ]
+  },
+  {
+    "index": 23,
+    "title": "Eco-Friendly Treehouse Retreat",
+    "query": "Costa Rica, Costa Rica",
+    "place_name": "Costa Rica, Lo Prado, Santiago Metropolitan Region 8980000, Chile",
+    "relevance": 1,
+    "coordinates": [
+      -70.737549,
+      -33.436864
+    ]
+  },
+  {
+    "index": 24,
+    "title": "Historic Cottage in Charleston",
+    "query": "Charleston, United States",
+    "place_name": "Charleston, South Carolina, United States",
+    "relevance": 1,
+    "coordinates": [
+      -79.938628,
+      32.789284
+    ]
+  },
+  {
+    "index": 25,
+    "title": "Modern Apartment in Tokyo",
+    "query": "Tokyo, Japan",
+    "place_name": "Tokyo Prefecture, Japan",
+    "relevance": 1,
+    "coordinates": [
+      139.692526,
+      35.68882
+    ]
+  },
+  {
+    "index": 26,
+    "title": "Lakefront Cabin in New Hampshire",
+    "query": "New Hampshire, United States",
+    "place_name": "New Hampshire, United States",
+    "relevance": 1,
+    "coordinates": [
+      -71.578305,
+      43.689888
+    ]
+  },
+  {
+    "index": 27,
+    "title": "Luxury Villa in the Maldives",
+    "query": "Maldives, Maldives",
+    "place_name": "Maldives",
+    "relevance": 0.5,
+    "coordinates": [
+      73.511049,
+      4.178874
+    ]
+  },
+  {
+    "index": 28,
+    "title": "Ski Chalet in Aspen",
+    "query": "Aspen, United States",
+    "place_name": "Aspen, Colorado, United States",
+    "relevance": 1,
+    "coordinates": [
+      -106.819217,
+      39.190681
+    ]
+  },
+  {
+    "index": 29,
+    "title": "Secluded Beach House in Costa Rica",
+    "query": "Costa Rica, Costa Rica",
+    "place_name": "Costa Rica, Lo Prado, Santiago Metropolitan Region 8980000, Chile",
+    "relevance": 1,
+    "coordinates": [
+      -70.737549,
+      -33.436864
+    ]
+  }
+]

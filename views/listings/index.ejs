@@ -1,0 +1,37 @@
+<% layout('layouts/boilerplate') %>
+<h3>All Listings</h3>
+<div class="mb-3 filters-row">
+    <div id="tagFilters" class="mb-2"></div>
+    <div class="d-flex gap-2 align-items-center">
+        <input id="pageSearch" class="form-control" placeholder="Search by title, location, tags" />
+        <div class="form-check form-switch ms-2">
+            <input class="form-check-input" type="checkbox" id="togglePriceDisplay">
+            <label class="form-check-label" for="togglePriceDisplay">Show after taxes</label>
+        </div>
+    </div>
+    <hr>
+</div>
+<div id="listingsGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+    <% for(let listing of allListings){ %>
+    <div class="listing-card col" data-id="<%=listing._id%>" data-price="<%= listing.price %>" data-title="<%= listing.title.toLowerCase() %>" data-location="<%= (listing.location||'').toLowerCase() %>" data-tags="<%= (listing.tags || []).join(',') %>">
+    <a href="/listings/<%=listing._id%>" class="listing-link">
+    <div class="card cards">
+        <img src="<%=listing.image.url%>" class="card-img-top" alt="listing_image" style="height:20rem">
+        <div class="card-img-overlay"></div>
+        <div class="card-body">
+            <p class="card-text">
+                <b><%= listing.title %></b> <br>
+                <span class="price">&#8377; <span class="price-value"><%= listing.price.toLocaleString("en-IN") %></span></span> /night
+            </p>
+            <div class="tags mt-2">
+                <% (listing.tags || []).forEach(tag => { %>
+                    <span class="badge bg-light text-dark me-1 tag-item"><%= tag %></span>
+                <% }) %>
+            </div>
+        </div>
+    </div>
+    </a>
+    </div>
+    <% } %>
+</div>
+

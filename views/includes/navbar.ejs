@@ -1,0 +1,29 @@
+<nav class="navbar navbar-expand-md border-bottom sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fa-regular fa-compass"></i></a>
+    <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link" href="/listings">Home</a>
+        <a class="nav-link" href="/listings">All Listings</a>
+      </div>
+      <div class="navbar-nav ms-auto align-items-center">
+        <form class="d-flex me-2" role="search" onsubmit="return false;">
+          <input id="globalSearch" class="form-control" type="search" placeholder="Search listings" aria-label="Search">
+        </form>
+        <button id="themeToggle" class="btn btn-outline-secondary me-2" title="Toggle theme">Dark</button>
+        <a class="btn btn-dark add-btn" href="/listings/new">Add New Listing</a>
+        <div class="navbar-nav ms-2">
+        <% if(!currUser) {%>
+        <a class="nav-link" href="/signup">Sign Up</a>
+        <a class="nav-link" href="/login">Log in</a>
+        <% } %>
+        <% if(currUser) {%>
+        <a class="nav-link" href="/logout">Log out</a>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</nav>
